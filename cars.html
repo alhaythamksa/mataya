@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<title>السيارات · مَطَايَا</title>
+<meta name="description" content="اختر براند وموديل من السيارات والشاحنات وقارن بينها.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23111'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@dawod/thmanyah-font-web/index.min.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="index.html" aria-label="مطايا"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="16" cy="16" r="13"/><circle cx="16" cy="16" r="5" fill="currentColor"/><path d="M16 0V7M16 25V32M0 16H7M25 16H32"/></svg><span class="name" aria-hidden="true"><span>مطايا</span><span class="marks">مَطَايَا</span></span></a>
+<button class="burger" type="button" aria-label="القائمة" aria-expanded="false">☰</button>
+<nav aria-label="الرئيسية">
+<a href="index.html">الرئيسية</a>
+<details class="menu"><summary>الآلات</summary><ul><li><a href="car.html"><i class="num">01</i>السيارة</a></li><li><a href="plane.html"><i class="num">02</i>الطائرة</a></li><li><a href="train.html"><i class="num">03</i>القطار</a></li><li><a href="ship.html"><i class="num">04</i>السفينة</a></li><li><a href="satellite.html"><i class="num">05</i>القمر الصناعي</a></li><li><a href="robot.html"><i class="num">06</i>الروبوت</a></li><li><a href="cars.html" aria-current=page><i class="num">07</i>السيارات والشاحنات</a></li></ul></details>
+<a href="compare.html">قارن</a>
+<span class="soon">ركّبها بنفسك<small>قريباً…</small></span>
+<a href="index.html#features">المزايا</a>
+<details class="menu end-menu"><summary>التواصل</summary><ul><li><a href="mailto:hheloo135@gmail.com" dir="ltr">hheloo135@gmail.com</a></li></ul></details>
+</nav>
+<div class="actions"><button id="theme" type="button" aria-label="الوضع الغامق">☾</button><a class="btn" href="index.html#machines">جرّبها</a></div>
+</div>
+<div class="search"><input id="q" type="search" placeholder="ابحث عن آلة أو قطعة…" aria-label="ابحث في الموقع" autocomplete="off"><ul id="results" aria-live="polite" hidden></ul></div><div id="bar"></div></header>
+<main class="wrap">
+<div class="title solo"><div><h1>السيارات</h1><p>ددسن، وهايلكس، وباترول، وشاحنات. اختر مركبتين وقارن بينهما.</p></div></div>
+<div class="picks"><fieldset><legend>السيارة الأولى</legend><label>البراند<select id="brand-a"></select></label><label>الموديل<select id="model-a"></select></label></fieldset><fieldset><legend>السيارة الثانية</legend><label>البراند<select id="brand-b"></select></label><label>الموديل<select id="model-b"></select></label></fieldset></div>
+<div class="labs"><figure class="lab" id="art-a"></figure><figure class="lab" id="art-b"></figure></div>
+<section class="block"><h2>وجهاً لوجه</h2><table class="cmp" id="table"></table><p class="note">الرسمات تخطيطية بمقياس واحد، وليست نسخاً من السيارة. القيم تقريبية وتختلف حسب الفئة والسوق.</p></section>
+<script type="application/json" id="cars">[{"brand": "نيسان", "model": "ددسن 720", "year": 1984, "type": "single", "engine": "2.4 لتر Z24", "hp": 103, "nm": 182, "len": 4.74, "wb": 2.82, "note": "الددسن الكلاسيكي؛ المصادر تختلف في القوة حسب السوق", "checked": "none", "src": "https://www.carsguide.com.au/nissan/720/car-dimensions/1984"}, {"brand": "نيسان", "model": "ددسن D22", "year": 1999, "type": "pickup", "engine": "2.4 لتر KA24", "hp": 125, "nm": 198, "len": 5.08, "wb": 2.95, "note": "غمارتين؛ الأبعاد تختلف بين الأسواق", "checked": "engine", "src": "https://www.carsales.com.au/research/nissan/navara/1999/dx/df0039d2-77bc-412d-afb8-0080f1d9950b/"}, {"brand": "تويوتا", "model": "هايلكس", "year": 1998, "type": "pickup", "engine": "2.7 لتر بنزين", "hp": 145, "nm": 235, "len": 4.86, "wb": 2.85, "note": "غمارتين", "checked": "full", "src": "https://www.mynrma.com.au/open-road/car-reviews/toyota/1998-toyota-hilux-ute-review"}, {"brand": "تويوتا", "model": "هايلكس", "year": 2010, "type": "pickup", "engine": "2.7 لتر بنزين", "hp": 158, "nm": 241, "len": 5.26, "wb": 3.09, "note": "غمارتين", "checked": "full", "src": "https://www.carsales.com.au/research/toyota/hilux/2010/sr5"}, {"brand": "تويوتا", "model": "لاندكروزر 200", "year": 2013, "type": "suv", "engine": "5.7 لتر V8", "hp": 381, "nm": 544, "len": 4.95, "wb": 2.85, "note": "دفع رباعي كبير", "checked": "full", "src": "https://www.auto-data.net/en/toyota-land-cruiser-j200-facelift-2013-5.7-v8-381hp-4x4-ect-i-44058"}, {"brand": "تويوتا", "model": "كامري", "year": 2018, "type": "sedan", "engine": "2.5 لتر", "hp": 203, "nm": 249, "len": 4.88, "wb": 2.83, "note": "سيدان، أرقام السوق الأمريكي", "checked": "engine", "src": "https://www.auto-data.net/en/toyota-camry-viii-xv70-2.5-203hp-automatic-31136"}, {"brand": "نيسان", "model": "باترول Y61", "year": 2006, "type": "suv", "engine": "4.8 لتر", "hp": 251, "nm": 420, "len": 5.05, "wb": 2.97, "note": "دفع رباعي كبير", "checked": "engine", "src": "https://www.autodata1.com/en/car/nissan/patrol/patrol-v-5-door-y61-facelift-2004-48-251-hp-4x4/m:amp"}, {"brand": "نيسان", "model": "باترول Y62", "year": 2012, "type": "suv", "engine": "5.6 لتر V8", "hp": 400, "nm": 560, "len": 5.14, "wb": 3.08, "note": "دفع رباعي كبير", "checked": "full", "src": "https://www.auto-data.net/en/nissan-patrol-vi-y62-5.6-v8-400hp-4x4-automatic-43116"}, {"brand": "نيسان", "model": "صني", "year": 2015, "type": "sedan", "engine": "1.5 لتر", "hp": 99, "nm": 134, "len": 4.43, "wb": 2.6, "note": "سيدان صغيرة، تُباع أيضاً باسم ألميرا", "checked": "full", "src": "https://www.auto-data.net/en/nissan-almera-iii-n17-facelift-2015-1.5-99hp-38344"}, {"brand": "هيونداي", "model": "سوناتا", "year": 2015, "type": "sedan", "engine": "2.4 لتر", "hp": 185, "nm": 241, "len": 4.86, "wb": 2.8, "note": "سيدان، أرقام السوق الأمريكي", "checked": "full", "src": "https://www.cars.com/research/hyundai-sonata-2015/specs"}, {"brand": "هيونداي", "model": "إلنترا", "year": 2016, "type": "sedan", "engine": "2.0 لتر", "hp": 149, "nm": 179, "len": 4.57, "wb": 2.7, "note": "سيدان", "checked": "full", "src": "https://www.auto-data.net/en/hyundai-elantra-vi-ad-2.0-149hp-32725"}, {"brand": "فورد", "model": "F-150", "year": 2015, "type": "pickup", "engine": "5.0 لتر V8", "hp": 385, "nm": 525, "len": 5.89, "wb": 3.99, "note": "غمارتين كبيرة", "checked": "engine", "src": "https://www.jdpower.com/cars/2015/ford/f150-pickup/crew-cab-platinum-4wd/specs"}, {"brand": "فورد", "model": "تورس", "year": 2013, "type": "sedan", "engine": "3.5 لتر V6", "hp": 288, "nm": 344, "len": 5.15, "wb": 2.87, "note": "سيدان كبيرة", "checked": "full", "src": "https://www.edmunds.com/ford/taurus/2013/st-101420512/features-specs"}, {"brand": "شفروليه", "model": "تاهو", "year": 2015, "type": "suv", "engine": "5.3 لتر V8", "hp": 355, "nm": 519, "len": 5.18, "wb": 2.95, "note": "دفع رباعي كبير", "checked": "full", "src": "https://www.jdpower.com/cars/2015/chevrolet/tahoe/utility-4d-fleet-2wd-v8/specs"}, {"brand": "مرسيدس", "model": "أكتروس 1845", "year": 2018, "type": "tractor", "engine": "12.8 لتر ديزل", "hp": 449, "nm": 2200, "len": 6.0, "wb": 3.7, "note": "شاحنة رأس (تريلا) بدون المقطورة", "checked": "engine", "src": "https://www.greencarcongress.com/2015/07/20150703-om471.html"}, {"brand": "فولفو", "model": "FH16 750", "year": 2018, "type": "tractor", "engine": "16 لتر ديزل", "hp": 750, "nm": 3550, "len": 6.1, "wb": 3.7, "note": "من أقوى رؤوس الشاحنات", "checked": "engine", "src": "https://stpi.it.volvo.com/STPIFiles/Volvo/FactSheet/D16K750,%20EU6DS_Eng_06_313657624.pdf"}, {"brand": "إيسوزو", "model": "NPR", "year": 2015, "type": "truck", "engine": "5.2 لتر ديزل", "hp": 190, "nm": 513, "len": 6.0, "wb": 3.8, "note": "دينّا للنقل المتوسط؛ الأرقام تختلف حسب الفئة", "checked": "none", "src": "https://www.isuzu-intl.com/n-series-model-mena/npr-mena/"}]</script><script src="assets/cars.js" defer></script>
+</main>
+<footer id="contact"><div class="wrap">
+<a class="logo" href="index.html"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="16" cy="16" r="13"/><circle cx="16" cy="16" r="5" fill="currentColor"/><path d="M16 0V7M16 25V32M0 16H7M25 16H32"/></svg>مَطَايَا</a>
+<nav aria-label="روابط الموقع"><a href="index.html">الرئيسية</a><a href="privacy.html">سياسة الخصوصية</a></nav>
+<a class="mail" href="mailto:hheloo135@gmail.com" dir="ltr">hheloo135@gmail.com</a>
+<div class="end"><p><span class="num">© 2026</span> مَطَايَا</p></div>
+</div></footer>
+<script src="assets/search-index.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
